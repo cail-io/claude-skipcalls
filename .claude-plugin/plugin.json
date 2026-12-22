@@ -1,0 +1,23 @@
+{
+  "name": "skipcalls",
+  "version": "1.0.0",
+  "author": {
+    "name": "SkipCalls",
+    "email": "team@skipcalls.com",
+    "url": "https://skipcalls.com"
+  },
+  "homepage": "https://skipcalls.com/for-agents",
+  "license": "MIT",
+  "keywords": [
+    "skipcalls",
+    "ai receptionist",
+    "ai phone answering",
+    "phone calls",
+    "call transcripts",
+    "appointment booking",
+    "small business"
+  ],
+  "description": "Run your AI phone receptionist from Claude. Review inbound calls and transcripts, edit greetings and transfer rules, book appointments, text callers back and keep contacts up to date.",
+  "privacyPolicyUrl": "https://skipcalls.com/privacy",
+  "icon": "./assets/icon.png"
+}
