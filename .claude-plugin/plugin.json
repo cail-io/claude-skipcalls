@@ -1,5 +1,6 @@
 {
   "name": "skipcalls",
+  "displayName": "SkipCalls",
   "version": "1.0.0",
   "author": {
     "name": "SkipCalls",
@@ -7,6 +8,7 @@
     "url": "https://skipcalls.com"
   },
   "homepage": "https://skipcalls.com/for-agents",
+  "repository": "https://github.com/cail-io/claude-skipcalls",
   "license": "MIT",
   "keywords": [
     "skipcalls",
@@ -19,5 +21,8 @@
   ],
   "description": "Run your AI phone receptionist from Claude. Review inbound calls and transcripts, edit greetings and transfer rules, book appointments, text callers back and keep contacts up to date.",
   "privacyPolicyUrl": "https://skipcalls.com/privacy",
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "termsOfServiceUrl": "https://skipcalls.com/terms",
+  "supportUrl": "https://skipcalls.com/support",
+  "documentationUrl": "https://help.skipcalls.com/en/articles/17190533-connect-skipcalls-to-chatgpt-claude-grok-bot-or-muse"
 }
